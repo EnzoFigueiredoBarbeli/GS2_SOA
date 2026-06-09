@@ -83,7 +83,7 @@ O agronegócio brasileiro representa ~25% do PIB nacional, mas ainda sofre com p
 ## Como Executar
 
 ### Pré-requisitos
-- Java 17+
+- Java 21+
 - Maven 3.8+
 - Conexão com internet (para Open-Meteo API)
 
@@ -191,7 +191,7 @@ curl http://localhost:8080/gateway/satellite/farms
 
 ##  Tecnologias
 
-- Java 17
+- Java 21
 - Spring Boot 3.2.5
 - Spring Web (REST)
 - Spring Actuator (observabilidade)
