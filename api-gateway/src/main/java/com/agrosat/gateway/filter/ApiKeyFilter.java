@@ -16,7 +16,7 @@ import java.util.List;
 @Order(1)
 public class ApiKeyFilter implements Filter {
 
-    @Value("${agrosat.valid-api-keys}")
+    @Value("#{'${agrosat.valid-api-keys}'.split(',')}")
     private List<String> validApiKeys;
 
     // Endpoints públicos (não precisam de API Key)
