@@ -25,10 +25,8 @@ agrosat:
     satellite: http://localhost:8081
     alert:     http://localhost:8082
   # API Keys válidas (em prod: armazenar em vault/env var)
-  valid-api-keys:
-    - "agrosat-public-key-2026"
-    - "agrosat-admin-key-9999"
-    - "fiap-gs-demo-key"
+  
+valid-api-keys: agrosat-public-key-2026,agrosat-admin-key-9999,fiap-gs-demo-key
 
 logging:
   level:
